@@ -48,7 +48,7 @@ Si usas Filament con plugins:
 
 🧩 Compatibilidad
 
-Lara Zeus Bolt: v4lang.zip .x
+Lara Zeus Bolt: v4
 
 FilamentPHP: v4
 
